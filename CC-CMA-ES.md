@@ -1,1 +1,0 @@
-Information about CC-CMA-ES
